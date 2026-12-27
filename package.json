@@ -1,0 +1,16 @@
+{
+  "name": "npm-practice",
+  "version": "1.0.0",
+  "description": "My first project with npm",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "say": "cowsay \"I love npm scripts!\""
+  },
+  "keywords": [],
+  "author": "Pavel Songin",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^6.0.1"
+  }
+}
